@@ -1,0 +1,561 @@
+{
+  "index.html": {
+    "title": "Delish Bakery Round Rock | Eggless & Indian Fusion Cakes",
+    "description": "Custom 100% eggless & Indian fusion cakes baked in Round Rock, TX by Manju since 2021. Ras Malai, Lychee Rose & themed designs. 4.9★ (121 Google reviews).",
+    "canonical": "https://delishbakeryroundrock.com/",
+    "og": {
+      "title": "Delish Bakery Round Rock | Eggless & Indian Fusion Cakes",
+      "description": "Custom 100% eggless & Indian fusion cakes baked in Round Rock, TX by Manju since 2021. Ras Malai, Lychee Rose & themed designs. 4.9★ (121 Google reviews).",
+      "type": "website",
+      "url": "https://delishbakeryroundrock.com/",
+      "image": "https://delishbakeryroundrock.com/hero.jpg"
+    },
+    "jsonLd": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Bakery",
+          "@id": "https://delishbakeryroundrock.com/#bakery",
+          "name": "Delish Bakery",
+          "description": "Artisanal custom celebration bakery in Round Rock, Texas led by baker and cake artist Manju since 2021, specializing in 100% eggless cakes, Indian fusion flavors (Ras Malai, Lychee Rose, Eggless Butterscotch, Mango Cardamom), Classic Chocolate Truffle, and bespoke themed designs.",
+          "url": "https://delishbakeryroundrock.com/",
+          "telephone": "+1-561-344-7312",
+          "image": "https://delishbakeryroundrock.com/hero.jpg",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "3635 Ottati Pl",
+            "addressLocality": "Round Rock",
+            "addressRegion": "TX",
+            "postalCode": "78665",
+            "addressCountry": "US"
+          },
+          "areaServed": [
+            {
+              "@type": "City",
+              "name": "Round Rock",
+              "containedInPlace": {
+                "@type": "State",
+                "name": "Texas"
+              }
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Austin Metro",
+              "containedInPlace": {
+                "@type": "State",
+                "name": "Texas"
+              }
+            }
+          ],
+          "sameAs": [
+            "https://www.instagram.com/delishbakery.us/",
+            "https://maps.google.com/?cid=5569480403957864800"
+          ],
+          "hasMap": "https://maps.google.com/?cid=5569480403957864800",
+          "founder": {
+            "@type": "Person",
+            "name": "Manju",
+            "jobTitle": "Baker & Cake Artist"
+          },
+          "foundingDate": "2021",
+          "servesCuisine": [
+            "Indian Fusion Patisserie",
+            "Eggless Custom Cakes",
+            "Artisan Bakery"
+          ],
+          "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "reviewCount": "121",
+            "bestRating": "5",
+            "worstRating": "1"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://delishbakeryroundrock.com/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://delishbakeryroundrock.com/"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "flavors.html": {
+    "title": "Eggless & Indian Fusion Cake Flavors | Delish Bakery TX",
+    "description": "Explore 100% eggless cake flavors in Round Rock: Ras Malai, Lychee Rose, Eggless Butterscotch, Mango Cardamom & Classic Chocolate Truffle crafted by Manju.",
+    "canonical": "https://delishbakeryroundrock.com/flavors.html",
+    "og": {
+      "title": "Eggless & Indian Fusion Cake Flavors | Delish Bakery TX",
+      "description": "Explore 100% eggless cake flavors in Round Rock: Ras Malai, Lychee Rose, Eggless Butterscotch, Mango Cardamom & Classic Chocolate Truffle crafted by Manju.",
+      "type": "website",
+      "url": "https://delishbakeryroundrock.com/flavors.html",
+      "image": "https://delishbakeryroundrock.com/hero.jpg"
+    },
+    "jsonLd": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Bakery",
+          "@id": "https://delishbakeryroundrock.com/#bakery",
+          "name": "Delish Bakery",
+          "description": "Artisanal custom celebration bakery in Round Rock, Texas led by baker and cake artist Manju since 2021, specializing in 100% eggless cakes, Indian fusion flavors (Ras Malai, Lychee Rose, Eggless Butterscotch, Mango Cardamom), Classic Chocolate Truffle, and bespoke themed designs.",
+          "url": "https://delishbakeryroundrock.com/",
+          "telephone": "+1-561-344-7312",
+          "image": "https://delishbakeryroundrock.com/hero.jpg",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "3635 Ottati Pl",
+            "addressLocality": "Round Rock",
+            "addressRegion": "TX",
+            "postalCode": "78665",
+            "addressCountry": "US"
+          },
+          "areaServed": [
+            {
+              "@type": "City",
+              "name": "Round Rock",
+              "containedInPlace": {
+                "@type": "State",
+                "name": "Texas"
+              }
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Austin Metro",
+              "containedInPlace": {
+                "@type": "State",
+                "name": "Texas"
+              }
+            }
+          ],
+          "sameAs": [
+            "https://www.instagram.com/delishbakery.us/",
+            "https://maps.google.com/?cid=5569480403957864800"
+          ],
+          "hasMap": "https://maps.google.com/?cid=5569480403957864800",
+          "founder": {
+            "@type": "Person",
+            "name": "Manju",
+            "jobTitle": "Baker & Cake Artist"
+          },
+          "foundingDate": "2021",
+          "servesCuisine": [
+            "Indian Fusion Patisserie",
+            "Eggless Custom Cakes",
+            "Artisan Bakery"
+          ],
+          "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "reviewCount": "121",
+            "bestRating": "5",
+            "worstRating": "1"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://delishbakeryroundrock.com/flavors.html#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://delishbakeryroundrock.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Flavors",
+              "item": "https://delishbakeryroundrock.com/flavors.html"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "custom-cakes.html": {
+    "title": "Custom Celebration Cakes in Round Rock | Delish Bakery",
+    "description": "Order bespoke 1st birthday, baby shower, wedding & anniversary cakes in Round Rock, TX. Handcrafted eggless & Indian fusion designs with 5–7 days notice.",
+    "canonical": "https://delishbakeryroundrock.com/custom-cakes.html",
+    "og": {
+      "title": "Custom Celebration Cakes in Round Rock | Delish Bakery",
+      "description": "Order bespoke 1st birthday, baby shower, wedding & anniversary cakes in Round Rock, TX. Handcrafted eggless & Indian fusion designs with 5–7 days notice.",
+      "type": "website",
+      "url": "https://delishbakeryroundrock.com/custom-cakes.html",
+      "image": "https://delishbakeryroundrock.com/hero.jpg"
+    },
+    "jsonLd": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Bakery",
+          "@id": "https://delishbakeryroundrock.com/#bakery",
+          "name": "Delish Bakery",
+          "description": "Artisanal custom celebration bakery in Round Rock, Texas led by baker and cake artist Manju since 2021, specializing in 100% eggless cakes, Indian fusion flavors (Ras Malai, Lychee Rose, Eggless Butterscotch, Mango Cardamom), Classic Chocolate Truffle, and bespoke themed designs.",
+          "url": "https://delishbakeryroundrock.com/",
+          "telephone": "+1-561-344-7312",
+          "image": "https://delishbakeryroundrock.com/hero.jpg",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "3635 Ottati Pl",
+            "addressLocality": "Round Rock",
+            "addressRegion": "TX",
+            "postalCode": "78665",
+            "addressCountry": "US"
+          },
+          "areaServed": [
+            {
+              "@type": "City",
+              "name": "Round Rock",
+              "containedInPlace": {
+                "@type": "State",
+                "name": "Texas"
+              }
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Austin Metro",
+              "containedInPlace": {
+                "@type": "State",
+                "name": "Texas"
+              }
+            }
+          ],
+          "sameAs": [
+            "https://www.instagram.com/delishbakery.us/",
+            "https://maps.google.com/?cid=5569480403957864800"
+          ],
+          "hasMap": "https://maps.google.com/?cid=5569480403957864800",
+          "founder": {
+            "@type": "Person",
+            "name": "Manju",
+            "jobTitle": "Baker & Cake Artist"
+          },
+          "foundingDate": "2021",
+          "servesCuisine": [
+            "Indian Fusion Patisserie",
+            "Eggless Custom Cakes",
+            "Artisan Bakery"
+          ],
+          "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "reviewCount": "121",
+            "bestRating": "5",
+            "worstRating": "1"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://delishbakeryroundrock.com/custom-cakes.html#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://delishbakeryroundrock.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Custom Cakes",
+              "item": "https://delishbakeryroundrock.com/custom-cakes.html"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "reviews.html": {
+    "title": "4.9★ Reviews (121 Google Ratings) | Delish Bakery TX",
+    "description": "Read why Round Rock & Austin families rate Delish Bakery 4.9★ across 121 Google reviews for Manju’s eggless Indian fusion flavors and custom cake artistry.",
+    "canonical": "https://delishbakeryroundrock.com/reviews.html",
+    "og": {
+      "title": "4.9★ Reviews (121 Google Ratings) | Delish Bakery TX",
+      "description": "Read why Round Rock & Austin families rate Delish Bakery 4.9★ across 121 Google reviews for Manju’s eggless Indian fusion flavors and custom cake artistry.",
+      "type": "website",
+      "url": "https://delishbakeryroundrock.com/reviews.html",
+      "image": "https://delishbakeryroundrock.com/hero.jpg"
+    },
+    "jsonLd": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Bakery",
+          "@id": "https://delishbakeryroundrock.com/#bakery",
+          "name": "Delish Bakery",
+          "description": "Artisanal custom celebration bakery in Round Rock, Texas led by baker and cake artist Manju since 2021, specializing in 100% eggless cakes, Indian fusion flavors (Ras Malai, Lychee Rose, Eggless Butterscotch, Mango Cardamom), Classic Chocolate Truffle, and bespoke themed designs.",
+          "url": "https://delishbakeryroundrock.com/",
+          "telephone": "+1-561-344-7312",
+          "image": "https://delishbakeryroundrock.com/hero.jpg",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "3635 Ottati Pl",
+            "addressLocality": "Round Rock",
+            "addressRegion": "TX",
+            "postalCode": "78665",
+            "addressCountry": "US"
+          },
+          "areaServed": [
+            {
+              "@type": "City",
+              "name": "Round Rock",
+              "containedInPlace": {
+                "@type": "State",
+                "name": "Texas"
+              }
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Austin Metro",
+              "containedInPlace": {
+                "@type": "State",
+                "name": "Texas"
+              }
+            }
+          ],
+          "sameAs": [
+            "https://www.instagram.com/delishbakery.us/",
+            "https://maps.google.com/?cid=5569480403957864800"
+          ],
+          "hasMap": "https://maps.google.com/?cid=5569480403957864800",
+          "founder": {
+            "@type": "Person",
+            "name": "Manju",
+            "jobTitle": "Baker & Cake Artist"
+          },
+          "foundingDate": "2021",
+          "servesCuisine": [
+            "Indian Fusion Patisserie",
+            "Eggless Custom Cakes",
+            "Artisan Bakery"
+          ],
+          "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "reviewCount": "121",
+            "bestRating": "5",
+            "worstRating": "1"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://delishbakeryroundrock.com/reviews.html#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://delishbakeryroundrock.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Reviews",
+              "item": "https://delishbakeryroundrock.com/reviews.html"
+            }
+          ]
+        },
+        {
+          "@type": "Review",
+          "@id": "https://delishbakeryroundrock.com/reviews.html#review-sweta-desai",
+          "itemReviewed": {
+            "@id": "https://delishbakeryroundrock.com/#bakery"
+          },
+          "author": {
+            "@type": "Person",
+            "name": "Sweta Desai"
+          },
+          "reviewRating": {
+            "@type": "Rating",
+            "ratingValue": "5",
+            "bestRating": "5",
+            "worstRating": "1"
+          },
+          "reviewBody": "Absolutely loved the cakes! I’ve ordered twice, and both times my guests couldn’t stop raving about them! The flavors are simply amazing. The Ras Malai cake was so delicious, light, and perfectly balanced. I was a little skeptical about trying the Lychee..."
+        },
+        {
+          "@type": "Review",
+          "@id": "https://delishbakeryroundrock.com/reviews.html#review-aparna-patro",
+          "itemReviewed": {
+            "@id": "https://delishbakeryroundrock.com/#bakery"
+          },
+          "author": {
+            "@type": "Person",
+            "name": "Aparna Patro"
+          },
+          "reviewRating": {
+            "@type": "Rating",
+            "ratingValue": "5",
+            "bestRating": "5",
+            "worstRating": "1"
+          },
+          "reviewBody": "Manju is such an amazing artist and baker. She makes one of the most beautiful cakes, we have been ordering the cakes since 2021. I have recommended her to quite a lot of others too."
+        },
+        {
+          "@type": "Review",
+          "@id": "https://delishbakeryroundrock.com/reviews.html#review-sowmya-puranam",
+          "itemReviewed": {
+            "@id": "https://delishbakeryroundrock.com/#bakery"
+          },
+          "author": {
+            "@type": "Person",
+            "name": "Sowmya Puranam"
+          },
+          "reviewRating": {
+            "@type": "Rating",
+            "ratingValue": "5",
+            "bestRating": "5",
+            "worstRating": "1"
+          },
+          "reviewBody": "We ordered Eggless butterscotch lion themed cake for our son's first birthday it was really tasty and cake design was perfect too. Will definitely order from Manju again!!"
+        }
+      ]
+    }
+  },
+  "visit.html": {
+    "title": "Order & Pickup in Round Rock, TX | Delish Bakery FAQs",
+    "description": "Schedule custom cake pickup at 3635 Ottati Pl, Round Rock, TX 78665. Call (561) 344-7312 and read FAQs on eggless cakes, Ras Malai flavors & lead times.",
+    "canonical": "https://delishbakeryroundrock.com/visit.html",
+    "og": {
+      "title": "Order & Pickup in Round Rock, TX | Delish Bakery FAQs",
+      "description": "Schedule custom cake pickup at 3635 Ottati Pl, Round Rock, TX 78665. Call (561) 344-7312 and read FAQs on eggless cakes, Ras Malai flavors & lead times.",
+      "type": "website",
+      "url": "https://delishbakeryroundrock.com/visit.html",
+      "image": "https://delishbakeryroundrock.com/hero.jpg"
+    },
+    "jsonLd": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Bakery",
+          "@id": "https://delishbakeryroundrock.com/#bakery",
+          "name": "Delish Bakery",
+          "description": "Artisanal custom celebration bakery in Round Rock, Texas led by baker and cake artist Manju since 2021, specializing in 100% eggless cakes, Indian fusion flavors (Ras Malai, Lychee Rose, Eggless Butterscotch, Mango Cardamom), Classic Chocolate Truffle, and bespoke themed designs.",
+          "url": "https://delishbakeryroundrock.com/",
+          "telephone": "+1-561-344-7312",
+          "image": "https://delishbakeryroundrock.com/hero.jpg",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "3635 Ottati Pl",
+            "addressLocality": "Round Rock",
+            "addressRegion": "TX",
+            "postalCode": "78665",
+            "addressCountry": "US"
+          },
+          "areaServed": [
+            {
+              "@type": "City",
+              "name": "Round Rock",
+              "containedInPlace": {
+                "@type": "State",
+                "name": "Texas"
+              }
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Austin Metro",
+              "containedInPlace": {
+                "@type": "State",
+                "name": "Texas"
+              }
+            }
+          ],
+          "sameAs": [
+            "https://www.instagram.com/delishbakery.us/",
+            "https://maps.google.com/?cid=5569480403957864800"
+          ],
+          "hasMap": "https://maps.google.com/?cid=5569480403957864800",
+          "founder": {
+            "@type": "Person",
+            "name": "Manju",
+            "jobTitle": "Baker & Cake Artist"
+          },
+          "foundingDate": "2021",
+          "servesCuisine": [
+            "Indian Fusion Patisserie",
+            "Eggless Custom Cakes",
+            "Artisan Bakery"
+          ],
+          "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "reviewCount": "121",
+            "bestRating": "5",
+            "worstRating": "1"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://delishbakeryroundrock.com/visit.html#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://delishbakeryroundrock.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Visit & Order",
+              "item": "https://delishbakeryroundrock.com/visit.html"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://delishbakeryroundrock.com/visit.html#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Are 100% eggless celebration cakes available at Delish Bakery in Round Rock?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. 100% eggless celebration cakes are a core specialty at Delish Bakery. Every signature flavor and custom themed cake baked by Manju in Round Rock can be crafted completely eggless with a light, moist crumb and balanced sweetness."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What Ras Malai and Indian fusion cake flavors does Manju bake?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Delish Bakery offers signature Indian fusion cake flavors including Ras Malai, Lychee Rose, Eggless Butterscotch, and Mango Cardamom, alongside timeless favorites like Classic Chocolate Truffle."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How far in advance should I order a custom cake in Round Rock?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "We recommend placing custom celebration cake orders 5 to 7 days in advance so Manju has dedicated time to plan your custom theme, prepare fresh fillings, and finish every decorative detail. Call or text (561) 344-7312 or message @delishbakery.us on Instagram to reserve your date."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can Delish Bakery make custom themed cakes for 1st birthdays, baby showers, and weddings?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Manju designs bespoke custom themed cakes for 1st birthdays (such as custom animal and character themes), baby showers, weddings, anniversaries, and family milestones, tailored to your color palette, serving size, and flavor choice."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Where do I pick up my cake order in Round Rock, TX?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Scheduled custom cake pickups take place at Delish Bakery, 3635 Ottati Pl, Round Rock, TX 78665. Reach out at (561) 344-7312 to confirm your pickup window and directions."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
