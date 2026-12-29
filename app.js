@@ -9,6 +9,62 @@
 (function () {
   'use strict';
 
+  const prefersReducedMotion =
+    typeof window !== 'undefined' &&
+    window.matchMedia &&
+    window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ------------------------------------------------------------------------
+     0. Progressive Editorial Scroll Reveals
+     ------------------------------------------------------------------------ */
+  function initScrollReveals() {
+    if (prefersReducedMotion || !('IntersectionObserver' in window)) return;
+
+    const groups = [
+      { selector: '.craft-pillar', stagger: 60 },
+      { selector: '.pathway-card', stagger: 60 },
+      { selector: '.tasting-item', stagger: 55 },
+      { selector: '.review-card', stagger: 70 },
+      { selector: '.stat-box', stagger: 60 },
+      { selector: '.info-card', stagger: 70 },
+      { selector: '.quote-feature', stagger: 0, heavy: true },
+      { selector: '.cta-band', stagger: 0, heavy: true }
+    ];
+
+    const targets = [];
+
+    groups.forEach(function (group) {
+      const nodes = document.querySelectorAll(group.selector);
+      nodes.forEach(function (el, idx) {
+        el.classList.add('js-reveal');
+        if (group.heavy) el.classList.add('js-reveal--heavy');
+        if (group.stagger > 0) {
+          const delay = Math.min(idx * group.stagger, 260);
+          el.style.setProperty('--reveal-delay', delay + 'ms');
+        }
+        targets.push(el);
+      });
+    });
+
+    if (!targets.length) return;
+
+    const observer = new IntersectionObserver(
+      function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-revealed');
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.14, rootMargin: '0px 0px -32px 0px' }
+    );
+
+    targets.forEach(function (el) {
+      observer.observe(el);
+    });
+  }
+
   /* ------------------------------------------------------------------------
      1. Mobile Navigation Drawer
      ------------------------------------------------------------------------ */
@@ -73,8 +129,17 @@
       flavorCards.forEach(function (card) {
         const tags = (card.getAttribute('data-tags') || '').split(/\s+/);
         const matches = filterKey === 'all' || tags.includes(filterKey);
+        card.classList.remove('is-filtering-in');
         card.hidden = !matches;
-        if (matches) visibleCount += 1;
+        if (matches) {
+          if (!prefersReducedMotion) {
+            const delay = Math.min(visibleCount * 35, 175);
+            card.style.setProperty('--stagger-delay', delay + 'ms');
+            void card.offsetWidth;
+            card.classList.add('is-filtering-in');
+          }
+          visibleCount += 1;
+        }
       });
 
       filterButtons.forEach(function (btn) {
@@ -263,15 +328,22 @@
     };
   }
 
-  function updateCakeVisualizer(flavorName, arch) {
+  function updateCakeVisualizer(flavorName, arch, isUserChange) {
     const viz = document.getElementById('cake-visualizer');
     if (!viz) return;
 
     const palette = CAKE_PALETTES[flavorName] || CAKE_PALETTES['Ras Malai'];
     const tiers = arch.tiers || 2;
+    const prevFlavor = viz.getAttribute('data-flavor');
 
     viz.setAttribute('data-tiers', String(tiers));
     viz.setAttribute('data-flavor', palette.slug);
+
+    if (isUserChange && prevFlavor !== palette.slug && !prefersReducedMotion) {
+      viz.classList.remove('is-flavor-bloom');
+      void viz.offsetWidth;
+      viz.classList.add('is-flavor-bloom');
+    }
 
     const tier1 = document.getElementById('cake-tier-1');
     const tier2 = document.getElementById('cake-tier-2');
@@ -367,8 +439,22 @@
       });
     }
 
+    function updateSpecText(el, nextText, shouldPulse) {
+      if (!el) return;
+      const changed = el.textContent !== nextText;
+      el.textContent = nextText;
+      if (shouldPulse && changed && !prefersReducedMotion) {
+        el.classList.remove('is-updated');
+        void el.offsetWidth;
+        el.classList.add('is-updated');
+      }
+    }
+
+    let hasInitialized = false;
+
     function renderState() {
       const arch = getCakeArchitecture(state.guestCount);
+      const isUserChange = hasInitialized;
 
       dietaryBtns.forEach(function (btn) {
         const active = btn.getAttribute('data-dietary-option') === state.dietary;
@@ -392,15 +478,16 @@
       if (readoutGuests) readoutGuests.textContent = state.guestCount + ' guests';
       if (readoutSize) readoutSize.textContent = arch.size;
 
-      if (specDietary) specDietary.textContent = state.dietary;
-      if (specFlavor) specFlavor.textContent = state.flavor;
-      if (specGuests) specGuests.textContent = state.guestCount + ' guests';
-      if (specSize) specSize.textContent = arch.size;
-      if (specLead) specLead.textContent = arch.leadTime;
-      if (specOccasion) specOccasion.textContent = state.occasion;
+      updateSpecText(specDietary, state.dietary, isUserChange);
+      updateSpecText(specFlavor, state.flavor, isUserChange);
+      updateSpecText(specGuests, state.guestCount + ' guests', isUserChange);
+      updateSpecText(specSize, arch.size, isUserChange);
+      updateSpecText(specLead, arch.leadTime, isUserChange);
+      updateSpecText(specOccasion, state.occasion, isUserChange);
       if (specNote) specNote.textContent = arch.note;
 
-      updateCakeVisualizer(state.flavor, arch);
+      updateCakeVisualizer(state.flavor, arch, isUserChange);
+      hasInitialized = true;
     }
 
     dietaryBtns.forEach(function (btn) {
@@ -448,7 +535,13 @@
       event.preventDefault();
 
       if (successBox) successBox.hidden = true;
-      if (errorBox) errorBox.hidden = true;
+      if (errorBox) {
+        errorBox.hidden = true;
+        errorBox.classList.remove('is-shaking');
+      }
+      form.querySelectorAll('.is-invalid').forEach(function (input) {
+        input.classList.remove('is-invalid');
+      });
 
       const arch = getCakeArchitecture(state.guestCount);
       const formData = new FormData(form);
@@ -467,9 +560,19 @@
       };
 
       if (!payload.name || !payload.phone || !payload.eventDate) {
+        ['name', 'phone', 'eventDate'].forEach(function (fieldName) {
+          if (!payload[fieldName]) {
+            const input = form.querySelector('[name="' + fieldName + '"]');
+            if (input) input.classList.add('is-invalid');
+          }
+        });
         if (errorBox) {
           errorBox.textContent = 'Please fill in your name, phone number, and celebration date so Manju can check availability.';
           errorBox.hidden = false;
+          if (!prefersReducedMotion) {
+            void errorBox.offsetWidth;
+            errorBox.classList.add('is-shaking');
+          }
         }
         return;
       }
@@ -477,6 +580,7 @@
       const originalLabel = submitBtn ? submitBtn.textContent : '';
       if (submitBtn) {
         submitBtn.disabled = true;
+        submitBtn.classList.add('is-loading');
         submitBtn.textContent = 'Sending Cake Inquiry…';
       }
 
@@ -495,14 +599,18 @@
         }
 
         if (successBox) {
+          const checkSvg =
+            '<svg class="form-feedback__check" width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">' +
+            '<path d="M3.5 9.5L7.2 13.2L14.5 5.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>' +
+            '</svg>';
           successBox.innerHTML =
-            '<strong>Inquiry received for ' + escapeHtml(payload.name) + '.</strong><br>' +
+            '<div class="form-feedback__head">' + checkSvg + '<strong>Inquiry received for ' + escapeHtml(payload.name) + '.</strong></div>' +
             'Cake Spec: ' + escapeHtml(payload.dietary) + ' · ' + escapeHtml(payload.flavor) + ' · ' +
             escapeHtml(payload.recommendedSize) + ' (' + payload.guestCount + ' guests) for ' +
             escapeHtml(payload.occasion) + ' on ' + escapeHtml(payload.eventDate) + '.<br>' +
             'Manju will follow up to confirm design details and pickup timing in Round Rock. Need to share inspiration photos right away? Call or text <a href="tel:+15613447312" style="text-decoration:underline;font-weight:600;">(561) 344-7312</a>.';
           successBox.hidden = false;
-          successBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+          successBox.scrollIntoView({ behavior: prefersReducedMotion ? 'auto' : 'smooth', block: 'nearest' });
         }
 
         form.reset();
@@ -512,10 +620,15 @@
             'We could not submit your inquiry online right now. Please call or text Manju directly at <a href="tel:+15613447312" style="text-decoration:underline;font-weight:600;">(561) 344-7312</a> with your ' +
             escapeHtml(payload.dietary) + ' ' + escapeHtml(payload.flavor) + ' cake details for ' + escapeHtml(payload.eventDate) + '.';
           errorBox.hidden = false;
+          if (!prefersReducedMotion) {
+            void errorBox.offsetWidth;
+            errorBox.classList.add('is-shaking');
+          }
         }
       } finally {
         if (submitBtn) {
           submitBtn.disabled = false;
+          submitBtn.classList.remove('is-loading');
           submitBtn.textContent = originalLabel || 'Send Custom Cake Inquiry';
         }
       }
@@ -553,6 +666,7 @@
   }
 
   document.addEventListener('DOMContentLoaded', function () {
+    initScrollReveals();
     initMobileNav();
     initFlavorFilter();
     initCakeBuilder();

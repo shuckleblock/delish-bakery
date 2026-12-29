@@ -361,7 +361,15 @@
                     <stop offset="50%" stop-color="#F4ECE2" />
                     <stop offset="100%" stop-color="#DFD2C3" />
                   </linearGradient>
+                  <radialGradient id="cakeFlavorGlow" cx="50%" cy="54%" r="50%">
+                    <stop class="cake-glow-stop" offset="0%" stop-color="#F7E3B5" stop-opacity="0.58" />
+                    <stop class="cake-glow-stop" offset="58%" stop-color="#F7E3B5" stop-opacity="0.18" />
+                    <stop offset="100%" stop-color="#FCF8F3" stop-opacity="0" />
+                  </radialGradient>
                 </defs>
+
+                <!-- Ambient Flavor Halo -->
+                <circle class="cake-glow-circle" cx="140" cy="144" r="106" fill="url(#cakeFlavorGlow)" pointer-events="none" />
 
                 <!-- Porcelain Cake Stand -->
                 <g class="cake-stand">
