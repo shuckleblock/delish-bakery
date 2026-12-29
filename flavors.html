@@ -7,7 +7,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./styles.css?v=3">
+  <link rel="icon" href="./images/delish-logo.jpg" type="image/jpeg">
     <meta name="description" content="Explore 100% eggless cake flavors in Round Rock: Ras Malai, Lychee Rose, Eggless Butterscotch, Mango Cardamom &amp; Classic Chocolate Truffle crafted by Manju." />
   <link rel="canonical" href="https://delishbakeryroundrock.com/flavors.html" />
   <meta property="og:title" content="Eggless &amp; Indian Fusion Cake Flavors | Delish Bakery TX" />
@@ -116,8 +117,7 @@
   <header class="site-header">
     <div class="container site-header__inner">
       <a class="brand" href="./index.html" aria-label="Delish Bakery Home">
-        <span class="brand__name">Delish Bakery</span>
-        <span class="brand__meta">Round Rock &middot; Est. 2021</span>
+        <img class="brand__logo" src="./images/delish-header-logo.png" alt="Delish — cookies, cakes &amp; more" width="49" height="46">
       </a>
 
       <nav class="desktop-nav" aria-label="Primary navigation">
@@ -145,7 +145,9 @@
   <aside class="mobile-drawer" id="mobile-drawer" aria-hidden="true" aria-label="Mobile navigation">
     <div>
       <div class="mobile-drawer__head">
-        <span class="brand__name">Delish Bakery</span>
+        <a class="brand" href="./index.html" aria-label="Delish Bakery Home">
+          <img class="brand__logo brand__logo--drawer" src="./images/delish-header-logo.png" alt="Delish — cookies, cakes &amp; more" width="43" height="40">
+        </a>
         <button class="drawer-close" type="button" data-nav-close aria-label="Close menu">&times;</button>
       </div>
       <nav class="mobile-nav" aria-label="Mobile links">
@@ -164,13 +166,30 @@
   </aside>
 
   <main id="main-content">
-    <section class="page-hero">
-      <div class="container page-hero__inner">
-        <span class="eyebrow">Tasting Menu</span>
-        <h1>Signature Flavors &amp; 100% Eggless Patisserie Menu</h1>
-        <p class="lead">
-          Every cake on Manju&rsquo;s menu is available 100% eggless or as a classic sponge, balanced for a clean finish that lets real cardamom, saffron, lychee, mango, and dark chocolate shine. Select any flavor below to pre-load it into the Custom Cake Builder.
-        </p>
+    <section class="page-hero page-hero--flavors">
+      <div class="container page-hero__grid">
+        <div class="page-hero__inner">
+          <span class="eyebrow">01 / Tasting Menu</span>
+          <h1>Signature Flavors &amp; 100% Eggless Patisserie Menu</h1>
+          <p class="lead">
+            Every cake on Manju&rsquo;s menu is available 100% eggless or as a classic sponge, balanced for a clean finish that lets real cardamom, saffron, lychee, mango, and dark chocolate shine. Select any flavor below to pre-load it into the Custom Cake Builder.
+          </p>
+        </div>
+
+        <div class="page-hero__aside" aria-hidden="true">
+          <div class="hero-duet">
+            <div class="hero-duet__primary">
+              <img src="./images/rasmalai-pistachio-fusion-cake.jpg" alt="" width="1440" height="1800">
+            </div>
+            <div class="hero-duet__secondary">
+              <img src="./images/rose-lychee-just-married-sheet-cake.jpg" alt="" width="1290" height="960">
+            </div>
+            <div class="hero-duet__tag">
+              <span class="hero-duet__dot"></span>
+              <span>100% Eggless &middot; 7 Signatures</span>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -190,6 +209,9 @@
 
         <div class="flavor-grid">
           <article class="flavor-card" data-flavor-card data-tags="eggless fusion">
+            <div class="flavor-card__media">
+              <img src="./images/rasmalai-pistachio-fusion-cake.jpg" alt="Delish Bakery Ras Malai cake studded with green pistachios and topped with saffron rasmalai discs" width="1440" height="1800" loading="lazy">
+            </div>
             <div>
               <div class="flavor-card__top">
                 <span class="pill pill--sage">100% Eggless</span>
@@ -210,6 +232,9 @@
           </article>
 
           <article class="flavor-card" data-flavor-card data-tags="eggless fusion">
+            <div class="flavor-card__media">
+              <img src="./images/rose-lychee-just-married-sheet-cake.jpg" alt="Delish Bakery Rose Sponge and Lychee filling celebration cake with piped cream ruffles and fresh pink carnations" width="1290" height="960" loading="lazy">
+            </div>
             <div>
               <div class="flavor-card__top">
                 <span class="pill pill--sage">100% Eggless</span>
@@ -230,6 +255,9 @@
           </article>
 
           <article class="flavor-card" data-flavor-card data-tags="eggless classic">
+            <div class="flavor-card__media">
+              <img src="./images/pastel-blue-carousel-butterscotch-cake.jpg" alt="Delish Bakery signature Eggless Butterscotch custom carousel celebration cake" width="1440" height="1799" loading="lazy">
+            </div>
             <div>
               <div class="flavor-card__top">
                 <span class="pill pill--sage">100% Eggless</span>
@@ -250,6 +278,9 @@
           </article>
 
           <article class="flavor-card" data-flavor-card data-tags="eggless fusion">
+            <div class="flavor-card__media">
+              <img src="./images/purple-ivory-princess-rosette-cake.jpg" alt="Delish Bakery two-tier buttercream rosette celebration cake crafted in Mango and Butterscotch Indian fusion flavors" width="1402" height="1753" loading="lazy">
+            </div>
             <div>
               <div class="flavor-card__top">
                 <span class="pill pill--sage">100% Eggless</span>
@@ -270,6 +301,9 @@
           </article>
 
           <article class="flavor-card" data-flavor-card data-tags="eggless classic">
+            <div class="flavor-card__media">
+              <img src="./images/eggless-ferrero-rocher-chocolate-cake.jpg" alt="Delish Bakery Eggless Ferrero Rocher Chocolate cake with scalloped cocoa buttercream and hazelnut truffle centerpiece" width="1195" height="899" loading="lazy">
+            </div>
             <div>
               <div class="flavor-card__top">
                 <span class="pill pill--sage">100% Eggless</span>
@@ -290,6 +324,9 @@
           </article>
 
           <article class="flavor-card" data-flavor-card data-tags="eggless fusion">
+            <div class="flavor-card__media">
+              <img src="./images/jamun-anniversary-floral-goldleaf-cake.jpg" alt="Delish Bakery two-tier Indian fusion celebration cake adorned with edible gold leaf, sugar pearls, and fresh florals" width="720" height="1280" loading="lazy">
+            </div>
             <div>
               <div class="flavor-card__top">
                 <span class="pill pill--sage">100% Eggless</span>
@@ -310,6 +347,9 @@
           </article>
 
           <article class="flavor-card" data-flavor-card data-tags="eggless classic">
+            <div class="flavor-card__media">
+              <img src="./images/ivory-rose-tiered-wedding-cake.jpg" alt="Delish Bakery all-white three-tier celebration cake with fresh ivory roses and delicate buttercream waves" width="1290" height="2100" loading="lazy">
+            </div>
             <div>
               <div class="flavor-card__top">
                 <span class="pill pill--sage">100% Eggless</span>

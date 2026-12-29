@@ -7,7 +7,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./styles.css?v=3">
+  <link rel="icon" href="./images/delish-logo.jpg" type="image/jpeg">
     <meta name="description" content="Custom 100% eggless &amp; Indian fusion cakes baked in Round Rock, TX by Manju since 2021. Ras Malai, Lychee Rose &amp; themed designs. 4.9★ (121 Google reviews)." />
   <link rel="canonical" href="https://delishbakeryroundrock.com/" />
   <meta property="og:title" content="Delish Bakery Round Rock | Eggless &amp; Indian Fusion Cakes" />
@@ -110,8 +111,7 @@
   <header class="site-header">
     <div class="container site-header__inner">
       <a class="brand" href="./index.html" aria-label="Delish Bakery Home">
-        <span class="brand__name">Delish Bakery</span>
-        <span class="brand__meta">Round Rock &middot; Est. 2021</span>
+        <img class="brand__logo" src="./images/delish-header-logo.png" alt="Delish — cookies, cakes &amp; more" width="49" height="46">
       </a>
 
       <nav class="desktop-nav" aria-label="Primary navigation">
@@ -139,7 +139,9 @@
   <aside class="mobile-drawer" id="mobile-drawer" aria-hidden="true" aria-label="Mobile navigation">
     <div>
       <div class="mobile-drawer__head">
-        <span class="brand__name">Delish Bakery</span>
+        <a class="brand" href="./index.html" aria-label="Delish Bakery Home">
+          <img class="brand__logo brand__logo--drawer" src="./images/delish-header-logo.png" alt="Delish — cookies, cakes &amp; more" width="43" height="40">
+        </a>
         <button class="drawer-close" type="button" data-nav-close aria-label="Close menu">&times;</button>
       </div>
       <nav class="mobile-nav" aria-label="Mobile links">
@@ -196,11 +198,11 @@
         <div class="hero__media">
           <figure class="hero__figure">
             <div class="hero__frame">
-              <img src="./hero.jpg" alt="Handcrafted artisan celebration cake by Delish Bakery in Round Rock with delicate floral piping and patisserie finish" width="800" height="1000" fetchpriority="high">
+              <img src="./hero.jpg" alt="Three-tier ivory buttercream wedding cake by Delish Bakery in Round Rock decorated with hand-piped palette-knife wildflowers and gold accents" width="1024" height="1379" fetchpriority="high">
             </div>
             <figcaption class="hero__caption">
-              <strong>Baked to order by Manju</strong>
-              <span>100% eggless ready &middot; Small-batch sponge</span>
+              <strong>Hand-piped floral wedding cake</strong>
+              <span>Signature Butterscotch &middot; Baked to order by Manju</span>
             </figcaption>
           </figure>
         </div>
@@ -351,6 +353,86 @@
               <a class="btn btn--ghost btn--sm" href="./reviews.html">All Reviews</a>
             </div>
           </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="atelier-gallery-heading">
+      <div class="container">
+        <div class="section-header section-header--split">
+          <div>
+            <span class="eyebrow">From @delishbakery.us</span>
+            <h2 id="atelier-gallery-heading">Recent custom creations from Manju&rsquo;s kitchen</h2>
+          </div>
+          <a class="btn btn--secondary" href="https://www.instagram.com/delishbakery.us/" target="_blank" rel="noopener noreferrer">Follow @delishbakery.us &rarr;</a>
+        </div>
+
+        <div class="atelier-gallery">
+          <figure class="gallery-card">
+            <div class="gallery-card__media">
+              <img src="./images/rasmalai-pistachio-fusion-cake.jpg" alt="Ras Malai Indian fusion cake studded with whole green pistachios and crowned with saffron rasmalai discs" width="1440" height="1800" loading="lazy">
+            </div>
+            <figcaption class="gallery-card__caption">
+              <span class="gallery-card__meta">Indian Fusion &middot; 100% Eggless</span>
+              <span class="gallery-card__title">Ras Malai Pistachio Cake</span>
+              <span class="gallery-card__desc">Saffron-cardamom sponge finished with whipped cream, roasted pistachios, and rasmalai discs.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <div class="gallery-card__media">
+              <img src="./images/ivory-rose-tiered-wedding-cake.jpg" alt="Three-tier all-white buttercream wedding cake with sculpted pleated ribbon waves, fresh ivory garden roses, and baby's breath" width="1290" height="2100" loading="lazy">
+            </div>
+            <figcaption class="gallery-card__caption">
+              <span class="gallery-card__meta">Wedding &middot; 3-Tier</span>
+              <span class="gallery-card__title">Ivory Rose &amp; Pleated Ribbon</span>
+              <span class="gallery-card__desc">Sculpted buttercream waves paired with fresh ivory garden roses and delicate baby&rsquo;s breath.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <div class="gallery-card__media">
+              <img src="./images/safari-animal-first-birthday-cake.jpg" alt="Two-tier safari jungle 1st birthday cake with sculpted fondant lion, zebra, giraffe, monkey, and chocolate tree-bark buttercream" width="720" height="1280" loading="lazy">
+            </div>
+            <figcaption class="gallery-card__caption">
+              <span class="gallery-card__meta">1st Birthday &middot; Custom Theme</span>
+              <span class="gallery-card__title">Safari Lion 1st Birthday</span>
+              <span class="gallery-card__desc">Hand-sculpted safari figurines over textured chocolate tree-bark and sunny ombre tiers.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <div class="gallery-card__media">
+              <img src="./images/sleepy-teddy-gender-reveal-cake.jpg" alt="Two-tier blush-peach and ivory striped gender reveal cake topped with a sleeping fondant teddy bear and hatbox bow" width="1200" height="1600" loading="lazy">
+            </div>
+            <figcaption class="gallery-card__caption">
+              <span class="gallery-card__meta">Gender Reveal &middot; 2-Tier</span>
+              <span class="gallery-card__title">Sleepy Teddy Hatbox Cake</span>
+              <span class="gallery-card__desc">Blush-and-ivory striped hatbox tiers topped with a handcrafted sleeping teddy bear.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <div class="gallery-card__media">
+              <img src="./images/pastel-blue-carousel-butterscotch-cake.jpg" alt="Two-tier pastel blue and ivory carousel celebration cake with gold-striped poles, sculpted horses, and buttercream ruffles" width="1440" height="1799" loading="lazy">
+            </div>
+            <figcaption class="gallery-card__caption">
+              <span class="gallery-card__meta">Butterscotch &middot; Custom Theme</span>
+              <span class="gallery-card__title">Pastel Blue Carousel Cake</span>
+              <span class="gallery-card__desc">Merry-go-round silhouette with royal-icing baroque swags in signature Butterscotch flavor.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <div class="gallery-card__media">
+              <img src="./images/jamun-anniversary-floral-goldleaf-cake.jpg" alt="Two-tier white buttercream 60th anniversary cake in Jamun flavor accented with edible gold leaf and fresh magenta roses" width="720" height="1280" loading="lazy">
+            </div>
+            <figcaption class="gallery-card__caption">
+              <span class="gallery-card__meta">Anniversary &middot; Jamun Fusion</span>
+              <span class="gallery-card__title">60th Anniversary Floral &amp; Gold Leaf</span>
+              <span class="gallery-card__desc">Indian fusion Jamun tiers finished with edible gold leaf, sugar pearls, and fresh roses.</span>
+            </figcaption>
+          </figure>
         </div>
       </div>
     </section>

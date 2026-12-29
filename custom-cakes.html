@@ -7,7 +7,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./styles.css?v=3">
+  <link rel="icon" href="./images/delish-logo.jpg" type="image/jpeg">
     <meta name="description" content="Order bespoke 1st birthday, baby shower, wedding &amp; anniversary cakes in Round Rock, TX. Handcrafted eggless &amp; Indian fusion designs with 5–7 days notice." />
   <link rel="canonical" href="https://delishbakeryroundrock.com/custom-cakes.html" />
   <meta property="og:title" content="Custom Celebration Cakes in Round Rock | Delish Bakery" />
@@ -116,8 +117,7 @@
   <header class="site-header">
     <div class="container site-header__inner">
       <a class="brand" href="./index.html" aria-label="Delish Bakery Home">
-        <span class="brand__name">Delish Bakery</span>
-        <span class="brand__meta">Round Rock &middot; Est. 2021</span>
+        <img class="brand__logo" src="./images/delish-header-logo.png" alt="Delish — cookies, cakes &amp; more" width="49" height="46">
       </a>
 
       <nav class="desktop-nav" aria-label="Primary navigation">
@@ -145,7 +145,9 @@
   <aside class="mobile-drawer" id="mobile-drawer" aria-hidden="true" aria-label="Mobile navigation">
     <div>
       <div class="mobile-drawer__head">
-        <span class="brand__name">Delish Bakery</span>
+        <a class="brand" href="./index.html" aria-label="Delish Bakery Home">
+          <img class="brand__logo brand__logo--drawer" src="./images/delish-header-logo.png" alt="Delish — cookies, cakes &amp; more" width="43" height="40">
+        </a>
         <button class="drawer-close" type="button" data-nav-close aria-label="Close menu">&times;</button>
       </div>
       <nav class="mobile-nav" aria-label="Mobile links">
@@ -164,13 +166,37 @@
   </aside>
 
   <main id="main-content">
-    <section class="page-hero">
-      <div class="container page-hero__inner">
-        <span class="eyebrow">Bespoke Cake Atelier</span>
-        <h1>Design Your Celebration Cake</h1>
-        <p class="lead">
-          Configure your dietary preference, signature flavor, guest count, and occasion below. Your live Cake Specification updates automatically and attaches directly to your inquiry for Manju.
-        </p>
+    <section class="page-hero page-hero--custom">
+      <div class="container page-hero__grid">
+        <div class="page-hero__inner">
+          <span class="eyebrow">02 / Bespoke Cake Atelier</span>
+          <h1>Design Your Celebration Cake</h1>
+          <p class="lead">
+            Configure your dietary preference, signature flavor, guest count, and occasion below. Your live Cake Specification updates automatically and attaches directly to your inquiry for Manju.
+          </p>
+        </div>
+
+        <div class="page-hero__aside">
+          <div class="hero-commission">
+            <div class="hero-commission__media">
+              <img src="./images/sleepy-teddy-gender-reveal-cake.jpg" alt="Handcrafted two-tier sleepy teddy bear celebration cake by Delish Bakery" width="1200" height="1600">
+            </div>
+            <div class="hero-commission__steps" aria-label="Custom cake ordering steps">
+              <div class="hero-commission__step">
+                <span class="hero-commission__num">01</span>
+                <span class="hero-commission__label">Configure Spec</span>
+              </div>
+              <div class="hero-commission__step">
+                <span class="hero-commission__num">02</span>
+                <span class="hero-commission__label">Confirm Date</span>
+              </div>
+              <div class="hero-commission__step">
+                <span class="hero-commission__num">03</span>
+                <span class="hero-commission__label">Fresh Pickup</span>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -529,6 +555,64 @@
             Pickup at 3635 Ottati Pl, Round Rock &middot; <a href="tel:+15613447312" style="text-decoration:underline;">(561) 344-7312</a>
           </p>
         </aside>
+      </div>
+    </section>
+
+    <section class="section section--alabaster" aria-labelledby="custom-inspiration-heading">
+      <div class="container">
+        <div class="section-header section-header--split">
+          <div>
+            <span class="eyebrow">Real Cakes by Manju</span>
+            <h2 id="custom-inspiration-heading">Recent themed &amp; sculpted inspiration from @delishbakery.us</h2>
+          </div>
+          <a class="btn btn--secondary" href="https://www.instagram.com/delishbakery.us/" target="_blank" rel="noopener noreferrer">See More on Instagram &rarr;</a>
+        </div>
+
+        <div class="atelier-gallery atelier-gallery--4">
+          <figure class="gallery-card">
+            <div class="gallery-card__media">
+              <img src="./images/winnie-the-pooh-floating-first-birthday-cake.jpg" alt="Gravity-defying three-tier Winnie the Pooh 1st birthday cake with tree trunk support, fondant characters, and honey pots" width="720" height="1280" loading="lazy">
+            </div>
+            <figcaption class="gallery-card__caption">
+              <span class="gallery-card__meta">1st Birthday &middot; Gravity-Defying</span>
+              <span class="gallery-card__title">Winnie the Pooh Floating Tier</span>
+              <span class="gallery-card__desc">Hand-crafted Hundred Acre Wood figurines, tree trunk, and honey drips.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <div class="gallery-card__media">
+              <img src="./images/safari-animal-first-birthday-cake.jpg" alt="Two-tier safari jungle 1st birthday cake with fondant lion, zebra, giraffe, and monkey figurines" width="720" height="1280" loading="lazy">
+            </div>
+            <figcaption class="gallery-card__caption">
+              <span class="gallery-card__meta">1st Birthday &middot; 2-Tier</span>
+              <span class="gallery-card__title">Safari Animal Celebration</span>
+              <span class="gallery-card__desc">Sculpted lion topper, jungle vines, and chocolate tree-bark finish.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <div class="gallery-card__media">
+              <img src="./images/mint-teddy-bear-baby-shower-cake.jpg" alt="Two-tier pastel mint and cream Oh Baby teddy bear baby shower cake with fondant clouds and stars" width="640" height="1136" loading="lazy">
+            </div>
+            <figcaption class="gallery-card__caption">
+              <span class="gallery-card__meta">Baby Shower &middot; 2-Tier</span>
+              <span class="gallery-card__title">Mint &amp; Cream &ldquo;Oh Baby!&rdquo;</span>
+              <span class="gallery-card__desc">Color-blocked pastel tiers with fur-textured teddy bears and clouds.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <div class="gallery-card__media">
+              <img src="./images/sleepy-teddy-gender-reveal-cake.jpg" alt="Two-tier blush and ivory striped hatbox gender reveal cake topped with a sleeping teddy bear" width="1200" height="1600" loading="lazy">
+            </div>
+            <figcaption class="gallery-card__caption">
+              <span class="gallery-card__meta">Gender Reveal &middot; 2-Tier</span>
+              <span class="gallery-card__title">&ldquo;He or She&rdquo; Hatbox Cake</span>
+              <span class="gallery-card__desc">Blush-peach stripes, sculpted gift-box lid bow, and sleepy teddy topper.</span>
+            </figcaption>
+          </figure>
+        </div>
       </div>
     </section>
   </main>

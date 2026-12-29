@@ -265,12 +265,29 @@ p {
   justify-content: space-between;
   gap: 24px;
   min-height: 64px;
+  padding-block: 4px;
 }
 
 .brand {
   display: inline-flex;
-  flex-direction: column;
-  gap: 2px;
+  align-items: center;
+  flex-shrink: 0;
+  transition: opacity var(--transition-fast);
+}
+
+.brand:hover {
+  opacity: 0.86;
+}
+
+.brand__logo {
+  display: block;
+  height: 46px;
+  width: auto;
+  object-fit: contain;
+}
+
+.brand__logo--drawer {
+  height: 40px;
 }
 
 .brand__name {
@@ -997,9 +1014,50 @@ p {
 
 /* Page Header (Subpages) */
 .page-hero {
-  padding-block: clamp(44px, 5.5vw, 72px) clamp(32px, 4vw, 48px);
+  position: relative;
+  overflow: hidden;
+  padding-block: clamp(44px, 5.5vw, 68px) clamp(36px, 4.5vw, 56px);
   border-bottom: 1px solid var(--border);
   background: var(--bg-alabaster);
+}
+
+.page-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(circle at 84% 38%, var(--page-tint, rgba(158, 66, 83, 0.06)), transparent 58%);
+}
+
+.page-hero--flavors {
+  --page-tint: rgba(158, 66, 83, 0.08);
+}
+
+.page-hero--custom {
+  --page-tint: rgba(196, 152, 88, 0.10);
+}
+
+.page-hero--reviews {
+  --page-tint: rgba(158, 66, 83, 0.075);
+}
+
+.page-hero--visit {
+  --page-tint: rgba(63, 93, 66, 0.085);
+}
+
+.page-hero__grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(28px, 4vw, 48px);
+  align-items: center;
+}
+
+@media (min-width: 900px) {
+  .page-hero__grid {
+    grid-template-columns: minmax(0, 1.18fr) minmax(0, 0.82fr);
+    gap: clamp(32px, 4.5vw, 60px);
+  }
 }
 
 .page-hero__inner {
@@ -1010,7 +1068,284 @@ p {
 
 .page-hero__inner h1,
 .page-hero__inner .lead {
-  max-width: 46rem;
+  max-width: 40rem;
+}
+
+.page-hero__aside {
+  animation: editorialRise 520ms var(--ease-editorial) 140ms both;
+}
+
+/* 01 / Flavors — Overlapping Tasting Duet */
+.hero-duet {
+  position: relative;
+  max-width: 390px;
+  margin-inline: auto;
+  padding-bottom: 24px;
+}
+
+@media (min-width: 900px) {
+  .hero-duet {
+    margin-inline: auto 0;
+  }
+}
+
+.hero-duet__primary {
+  width: 78%;
+  margin-left: auto;
+  aspect-ratio: 4 / 4.6;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-card);
+  background: var(--bg-card);
+}
+
+.hero-duet__primary img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-duet__secondary {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 54%;
+  aspect-ratio: 4 / 3;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 3px solid var(--bg-alabaster);
+  box-shadow: var(--shadow-card);
+  background: var(--bg-card);
+}
+
+.hero-duet__secondary img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-duet__tag {
+  position: absolute;
+  top: 14px;
+  left: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 12px;
+  border-radius: 999px;
+  background: rgba(252, 248, 243, 0.96);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-soft);
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.hero-duet__dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent-sage);
+}
+
+/* 02 / Custom Cakes — Commission Snapshot Card */
+.hero-commission {
+  max-width: 400px;
+  margin-inline: auto;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+}
+
+@media (min-width: 900px) {
+  .hero-commission {
+    margin-inline: auto 0;
+  }
+}
+
+.hero-commission__media {
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: var(--bg-alabaster);
+  border-bottom: 1px solid var(--border);
+}
+
+.hero-commission__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 22%;
+}
+
+.hero-commission__steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  padding: 14px 16px;
+}
+
+.hero-commission__step {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.hero-commission__step + .hero-commission__step {
+  padding-left: 10px;
+  border-left: 1px solid var(--border);
+}
+
+.hero-commission__num {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--accent-rose);
+  letter-spacing: 0.04em;
+}
+
+.hero-commission__label {
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--ink);
+  line-height: 1.25;
+}
+
+/* 03 / Reviews — Editorial Proof Card */
+.hero-proof {
+  display: grid;
+  grid-template-columns: 108px 1fr;
+  gap: 16px;
+  align-items: center;
+  max-width: 430px;
+  margin-inline: auto;
+  padding: 14px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+}
+
+@media (min-width: 900px) {
+  .hero-proof {
+    margin-inline: auto 0;
+  }
+}
+
+.hero-proof__thumb {
+  width: 108px;
+  height: 136px;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  background: var(--bg-alabaster);
+  border: 1px solid var(--border);
+}
+
+.hero-proof__thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-proof__body {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.hero-proof__score {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.hero-proof__num {
+  font-family: var(--font-display);
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 1;
+  color: var(--ink);
+}
+
+.hero-proof__meta {
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--accent-rose);
+}
+
+.hero-proof__quote {
+  font-family: var(--font-display);
+  font-size: 17px;
+  line-height: 1.3;
+  color: var(--ink-muted);
+}
+
+.hero-proof__cite {
+  font-size: 12px;
+  color: var(--ink-subtle);
+}
+
+/* 04 / Visit — Studio Pickup At-a-Glance Card */
+.hero-studio-card {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  max-width: 400px;
+  margin-inline: auto;
+  padding: 20px 22px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+}
+
+@media (min-width: 900px) {
+  .hero-studio-card {
+    margin-inline: auto 0;
+  }
+}
+
+.hero-studio-card__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.hero-studio-card__rows {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-block: 12px;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.hero-studio-card__row {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.hero-studio-card__label {
+  font-size: 11.5px;
+  font-weight: 500;
+  color: var(--ink-subtle);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.hero-studio-card__val {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.hero-studio-card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
 }
 
 /* Flavors Filter & Grid (flavors.html) */
@@ -1143,6 +1478,123 @@ p {
 .flavor-card__tier {
   font-size: 13px;
   color: var(--ink-subtle);
+}
+
+.flavor-card__media {
+  margin: -24px -24px 0;
+  overflow: hidden;
+  border-radius: calc(var(--radius-md) - 1px) calc(var(--radius-md) - 1px) 0 0;
+  aspect-ratio: 4 / 3;
+  background: var(--bg-alabaster);
+  border-bottom: 1px solid var(--border);
+}
+
+.flavor-card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform var(--transition-slow);
+}
+
+.flavor-card:hover .flavor-card__media img {
+  transform: scale(1.03);
+}
+
+/* Atelier Photography Gallery (index.html, custom-cakes.html, reviews.html) */
+.atelier-gallery {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+@media (min-width: 640px) {
+  .atelier-gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 960px) {
+  .atelier-gallery {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+
+  .atelier-gallery--4 {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+  }
+}
+
+.gallery-card {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-soft);
+  transition: border-color var(--transition-fast), transform var(--transition-fast), box-shadow var(--transition-base);
+}
+
+.gallery-card:hover {
+  border-color: var(--accent-rose);
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-card);
+}
+
+.gallery-card__media {
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  background: var(--bg-alabaster);
+}
+
+.gallery-card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform var(--transition-slow);
+}
+
+.gallery-card:hover .gallery-card__media img {
+  transform: scale(1.035);
+}
+
+.gallery-card__caption {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 16px 18px 18px;
+}
+
+.gallery-card__meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--accent-rose);
+}
+
+.gallery-card__title {
+  font-family: var(--font-display);
+  font-size: 21px;
+  font-weight: 500;
+  line-height: 1.18;
+  color: var(--ink);
+}
+
+.gallery-card__desc {
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--ink-muted);
+}
+
+.atelier-strip {
+  margin-bottom: 32px;
 }
 
 /* Custom Cake Builder (custom-cakes.html) */

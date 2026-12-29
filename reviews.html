@@ -7,7 +7,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./styles.css?v=3">
+  <link rel="icon" href="./images/delish-logo.jpg" type="image/jpeg">
     <meta name="description" content="Read why Round Rock &amp; Austin families rate Delish Bakery 4.9★ across 121 Google reviews for Manju’s eggless Indian fusion flavors and custom cake artistry." />
   <link rel="canonical" href="https://delishbakeryroundrock.com/reviews.html" />
   <meta property="og:title" content="4.9★ Reviews (121 Google Ratings) | Delish Bakery TX" />
@@ -170,8 +171,7 @@
   <header class="site-header">
     <div class="container site-header__inner">
       <a class="brand" href="./index.html" aria-label="Delish Bakery Home">
-        <span class="brand__name">Delish Bakery</span>
-        <span class="brand__meta">Round Rock &middot; Est. 2021</span>
+        <img class="brand__logo" src="./images/delish-header-logo.png" alt="Delish — cookies, cakes &amp; more" width="49" height="46">
       </a>
 
       <nav class="desktop-nav" aria-label="Primary navigation">
@@ -199,7 +199,9 @@
   <aside class="mobile-drawer" id="mobile-drawer" aria-hidden="true" aria-label="Mobile navigation">
     <div>
       <div class="mobile-drawer__head">
-        <span class="brand__name">Delish Bakery</span>
+        <a class="brand" href="./index.html" aria-label="Delish Bakery Home">
+          <img class="brand__logo brand__logo--drawer" src="./images/delish-header-logo.png" alt="Delish — cookies, cakes &amp; more" width="43" height="40">
+        </a>
         <button class="drawer-close" type="button" data-nav-close aria-label="Close menu">&times;</button>
       </div>
       <nav class="mobile-nav" aria-label="Mobile links">
@@ -218,13 +220,31 @@
   </aside>
 
   <main id="main-content">
-    <section class="page-hero">
-      <div class="container page-hero__inner">
-        <span class="eyebrow">Baker &amp; Cake Artist</span>
-        <h1>Manju&rsquo;s Round Rock Atelier &amp; 4.9&#9733; Guest Stories</h1>
-        <p class="lead">
-          Since 2021, baker and cake artist Manju has built a devoted following across Round Rock and North Austin&mdash;earning a 4.9&#9733; rating across 121 Google reviews for bespoke designs that taste as memorable as they look.
-        </p>
+    <section class="page-hero page-hero--reviews">
+      <div class="container page-hero__grid">
+        <div class="page-hero__inner">
+          <span class="eyebrow">03 / Baker &amp; Cake Artist</span>
+          <h1>Manju&rsquo;s Round Rock Atelier &amp; 4.9&#9733; Guest Stories</h1>
+          <p class="lead">
+            Since 2021, baker and cake artist Manju has built a devoted following across Round Rock and North Austin&mdash;earning a 4.9&#9733; rating across 121 Google reviews for bespoke designs that taste as memorable as they look.
+          </p>
+        </div>
+
+        <div class="page-hero__aside">
+          <aside class="hero-proof" aria-label="Google rating highlight">
+            <div class="hero-proof__thumb">
+              <img src="./images/safari-animal-first-birthday-cake.jpg" alt="Safari lion 1st birthday cake by Manju" width="720" height="1280">
+            </div>
+            <div class="hero-proof__body">
+              <div class="hero-proof__score">
+                <span class="hero-proof__num">4.9&#9733;</span>
+                <span class="hero-proof__meta">121 Google Reviews</span>
+              </div>
+              <p class="hero-proof__quote">&ldquo;Light, perfectly balanced flavors and cake design was perfect too.&rdquo;</p>
+              <span class="hero-proof__cite">Round Rock families &middot; Since 2021</span>
+            </div>
+          </aside>
+        </div>
       </div>
     </section>
 
@@ -317,6 +337,50 @@
 
     <section class="section" aria-labelledby="atelier-cta-heading">
       <div class="container">
+        <div class="atelier-strip">
+          <div class="atelier-gallery atelier-gallery--4">
+            <figure class="gallery-card">
+              <div class="gallery-card__media">
+                <img src="./images/rasmalai-pistachio-fusion-cake.jpg" alt="Ras Malai pistachio Indian fusion cake crafted by Manju at Delish Bakery" width="1440" height="1800" loading="lazy">
+              </div>
+              <figcaption class="gallery-card__caption">
+                <span class="gallery-card__meta">Indian Fusion</span>
+                <span class="gallery-card__title">Ras Malai Pistachio</span>
+              </figcaption>
+            </figure>
+
+            <figure class="gallery-card">
+              <div class="gallery-card__media">
+                <img src="./images/safari-animal-first-birthday-cake.jpg" alt="Safari lion themed 1st birthday cake crafted by Manju at Delish Bakery" width="720" height="1280" loading="lazy">
+              </div>
+              <figcaption class="gallery-card__caption">
+                <span class="gallery-card__meta">1st Birthday</span>
+                <span class="gallery-card__title">Safari Lion Theme</span>
+              </figcaption>
+            </figure>
+
+            <figure class="gallery-card">
+              <div class="gallery-card__media">
+                <img src="./images/floral-wedding-butterscotch-cake.jpg" alt="Three-tier hand-piped floral wedding cake in Signature Butterscotch by Delish Bakery" width="1024" height="1379" loading="lazy">
+              </div>
+              <figcaption class="gallery-card__caption">
+                <span class="gallery-card__meta">Wedding</span>
+                <span class="gallery-card__title">Wildflower Butterscotch</span>
+              </figcaption>
+            </figure>
+
+            <figure class="gallery-card">
+              <div class="gallery-card__media">
+                <img src="./images/winnie-the-pooh-floating-first-birthday-cake.jpg" alt="Gravity-defying Winnie the Pooh 1st birthday cake crafted by Manju" width="720" height="1280" loading="lazy">
+              </div>
+              <figcaption class="gallery-card__caption">
+                <span class="gallery-card__meta">Sculpted Theme</span>
+                <span class="gallery-card__title">Winnie the Pooh Floating</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+
         <div class="cta-band">
           <div class="cta-band__copy">
             <span class="eyebrow">From the Atelier</span>

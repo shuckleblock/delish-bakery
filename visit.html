@@ -7,7 +7,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./styles.css?v=3">
+  <link rel="icon" href="./images/delish-logo.jpg" type="image/jpeg">
     <meta name="description" content="Schedule custom cake pickup at 3635 Ottati Pl, Round Rock, TX 78665. Call (561) 344-7312 and read FAQs on eggless cakes, Ras Malai flavors &amp; lead times." />
   <link rel="canonical" href="https://delishbakeryroundrock.com/visit.html" />
   <meta property="og:title" content="Order &amp; Pickup in Round Rock, TX | Delish Bakery FAQs" />
@@ -162,8 +163,7 @@
   <header class="site-header">
     <div class="container site-header__inner">
       <a class="brand" href="./index.html" aria-label="Delish Bakery Home">
-        <span class="brand__name">Delish Bakery</span>
-        <span class="brand__meta">Round Rock &middot; Est. 2021</span>
+        <img class="brand__logo" src="./images/delish-header-logo.png" alt="Delish — cookies, cakes &amp; more" width="49" height="46">
       </a>
 
       <nav class="desktop-nav" aria-label="Primary navigation">
@@ -191,7 +191,9 @@
   <aside class="mobile-drawer" id="mobile-drawer" aria-hidden="true" aria-label="Mobile navigation">
     <div>
       <div class="mobile-drawer__head">
-        <span class="brand__name">Delish Bakery</span>
+        <a class="brand" href="./index.html" aria-label="Delish Bakery Home">
+          <img class="brand__logo brand__logo--drawer" src="./images/delish-header-logo.png" alt="Delish — cookies, cakes &amp; more" width="43" height="40">
+        </a>
         <button class="drawer-close" type="button" data-nav-close aria-label="Close menu">&times;</button>
       </div>
       <nav class="mobile-nav" aria-label="Mobile links">
@@ -210,13 +212,38 @@
   </aside>
 
   <main id="main-content">
-    <section class="page-hero">
-      <div class="container page-hero__inner">
-        <span class="eyebrow">Round Rock Studio</span>
-        <h1>Pickup Details, Lead Times &amp; Custom Cake FAQ</h1>
-        <p class="lead">
-          All Delish Bakery cakes are baked fresh to order for scheduled pickup at 3635 Ottati Pl in Round Rock. Review ordering timelines, Texas heat transport tips, and answers to our most common questions below.
-        </p>
+    <section class="page-hero page-hero--visit">
+      <div class="container page-hero__grid">
+        <div class="page-hero__inner">
+          <span class="eyebrow">04 / Round Rock Studio</span>
+          <h1>Pickup Details, Lead Times &amp; Custom Cake FAQ</h1>
+          <p class="lead">
+            All Delish Bakery cakes are baked fresh to order for scheduled pickup at 3635 Ottati Pl in Round Rock. Review ordering timelines, Texas heat transport tips, and answers to our most common questions below.
+          </p>
+        </div>
+
+        <div class="page-hero__aside">
+          <aside class="hero-studio-card" aria-label="Studio pickup at a glance">
+            <div class="hero-studio-card__head">
+              <span class="pill pill--sage">Scheduled Pickup</span>
+              <span style="font-size:12px;color:var(--ink-subtle);">Round Rock, TX</span>
+            </div>
+            <div class="hero-studio-card__rows">
+              <div class="hero-studio-card__row">
+                <span class="hero-studio-card__label">Studio Address</span>
+                <span class="hero-studio-card__val">3635 Ottati Pl, Round Rock, TX 78665</span>
+              </div>
+              <div class="hero-studio-card__row">
+                <span class="hero-studio-card__label">Lead Time</span>
+                <span class="hero-studio-card__val">5&ndash;7 days (single) &middot; 10&ndash;14 days (tiered)</span>
+              </div>
+            </div>
+            <div class="hero-studio-card__actions">
+              <a class="btn btn--primary btn--sm" href="tel:+15613447312">Call (561) 344-7312</a>
+              <a class="btn btn--secondary btn--sm" href="https://maps.google.com/?cid=5569480403957864800" target="_blank" rel="noopener noreferrer">Maps &rarr;</a>
+            </div>
+          </aside>
+        </div>
       </div>
     </section>
 
