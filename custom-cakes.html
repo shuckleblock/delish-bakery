@@ -250,11 +250,24 @@
               <label for="guest-count-slider" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);">Number of guests</label>
               <input id="guest-count-slider" type="range" min="15" max="100" step="5" value="35" aria-describedby="readout-size">
               <div class="slider-ticks" aria-hidden="true">
-                <span>15 (1-Tier)</span>
-                <span>30</span>
-                <span>60 (2-Tier)</span>
-                <span>80</span>
-                <span>100 (3-Tier)</span>
+                <span class="slider-tick slider-tick--start" style="--tick-pos: 0%;">
+                  <span class="slider-tick__val">15</span>
+                  <span class="slider-tick__tier">1-Tier</span>
+                </span>
+                <span class="slider-tick" style="--tick-pos: 17.647%;">
+                  <span class="slider-tick__val">30</span>
+                </span>
+                <span class="slider-tick" style="--tick-pos: 52.941%;">
+                  <span class="slider-tick__val">60</span>
+                  <span class="slider-tick__tier">2-Tier</span>
+                </span>
+                <span class="slider-tick" style="--tick-pos: 76.471%;">
+                  <span class="slider-tick__val">80</span>
+                </span>
+                <span class="slider-tick slider-tick--end" style="--tick-pos: 100%;">
+                  <span class="slider-tick__val">100</span>
+                  <span class="slider-tick__tier">3-Tier</span>
+                </span>
               </div>
             </div>
           </div>
